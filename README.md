@@ -1,10 +1,10 @@
-# Money Tracking System
+# MoneyTracker
 
 A single-user browser app for recording income and expenses in US dollars. It shows transaction history, total income, total expenses, and the remaining balance.
 
 ## Run the project
 
-1. Extract the ZIP and open the Money_Tracking_System folder.
+1. Extract the ZIP and open the MoneyTracker folder.
 2. Double-click index.html to open it in Chrome, Edge, Firefox, or Safari. Keep index.html, styles.css, and tracker.js together.
 3. The app runs locally with no install, account, or internet connection needed.
 
