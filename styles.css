@@ -1,0 +1,25 @@
+:root { color-scheme: light; font-family: system-ui, sans-serif; color: #14232e; background: #eff4f5; }
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+main { max-width: 970px; margin: 0 auto; padding: 2rem 1rem; }
+h1 { font-size: clamp(1.8rem, 5vw, 3rem); margin: 0 0 1.25rem; }
+h2 { font-size: 1.2rem; margin: 0 0 1rem; }
+.totals { display: grid; grid-template-columns: repeat(auto-fit, minmax(175px, 1fr)); gap: .85rem; }
+.totals div, .panel { background: white; border: 1px solid #cfdbdd; border-radius: 12px; padding: 1.2rem; }
+.totals div:last-child { background: #11453e; color: white; }
+.totals strong { display: block; font-size: 1.65rem; margin-top: .35rem; overflow-wrap: anywhere; }
+.panel { margin-top: 1rem; }
+form { display: grid; grid-template-columns: repeat(auto-fit, minmax(155px, 1fr)); gap: .85rem; align-items: end; }
+label { display: grid; gap: .35rem; font-weight: 600; min-width: 0; }
+.description { grid-column: 1 / -1; }
+input, select, button { font: inherit; padding: .55rem .65rem; border-radius: 6px; border: 1px solid #70898a; }
+input, select { width: 100%; background: white; color: inherit; }
+button { background: #11453e; color: white; cursor: pointer; }
+button.delete { color: #8a2424; border-color: #b99a9a; background: white; }
+:focus-visible { outline: 3px solid #2272b3; outline-offset: 2px; }
+#feedback:empty { display: none; }
+#table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; }
+td, th { text-align: left; border-bottom: 1px solid #dce4e5; padding: .6rem; }
+td:nth-child(2) { min-width: 125px; overflow-wrap: anywhere; }
+td:first-child, td:nth-child(5) { white-space: nowrap; }

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Money Tracking System</title>
+<link rel="stylesheet" href="styles.css">
+<script src="tracker.js" defer></script>
+</head>
+<body>
+<main>
+<header><h1>Money Tracking System</h1></header>
+<section class="totals" aria-label="Account totals">
+  <div><span>Total income</span><strong id="income">$0.00</strong></div>
+  <div><span>Total expenses</span><strong id="expenses">$0.00</strong></div>
+  <div><span>Remaining balance</span><strong id="balance">$0.00</strong></div>
+</section>
+<section class="panel">
+<h2>Add a transaction</h2>
+<form id="entry">
+  <label>Type<select name="kind" id="kind"><option>Income</option><option>Expense</option></select></label>
+  <label>Amount ($)<input name="amount" id="amount" inputmode="decimal" pattern="[0-9]+([.][0-9]{1,2})?" maxlength="12" placeholder="0.00" title="Use digits with up to two decimal places, such as 25.50" required></label>
+  <label>Date<input type="date" name="date" id="date" required></label>
+  <label id="category-field" hidden>Expense category<select name="category" id="category" disabled><option value="">Choose a category</option><option>Food</option><option>Gas</option><option>Shopping</option><option>Bills</option><option>Other</option></select></label>
+  <label class="description">Description<input name="description" id="description" maxlength="100" required></label>
+  <button type="submit">Add transaction</button>
+</form>
+<p id="feedback" role="status"></p>
+</section>
+<section class="panel">
+<h2>Transactions</h2>
+<p id="empty">No transactions yet.</p>
+<div id="table-wrap" hidden>
+<table>
+<thead><tr><th scope="col">Date</th><th scope="col">Description</th><th scope="col">Type</th><th scope="col">Category</th><th scope="col">Amount</th><th scope="col">Action</th></tr></thead>
+<tbody id="transactions"></tbody>
+</table>
+</div>
+</section>
+</main>
+</body>
+</html>
