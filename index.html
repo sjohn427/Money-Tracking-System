@@ -9,12 +9,13 @@
 </head>
 <body>
 <main>
-<header><h1>Money Tracking System</h1></header>
+<header><div class="brand" aria-hidden="true">$</div><h1>Money Tracking System</h1></header>
 <section class="totals" aria-label="Account totals">
-  <div><span>Total income</span><strong id="income">$0.00</strong></div>
-  <div><span>Total expenses</span><strong id="expenses">$0.00</strong></div>
-  <div><span>Remaining balance</span><strong id="balance">$0.00</strong></div>
+  <div class="balance"><span>Remaining balance</span><strong id="balance">$0.00</strong></div>
+  <div class="total income"><span>Total income</span><strong id="income">$0.00</strong></div>
+  <div class="total expense"><span>Total expenses</span><strong id="expenses">$0.00</strong></div>
 </section>
+<div class="workspace">
 <section class="panel">
 <h2>Add a transaction</h2>
 <form id="entry">
@@ -37,6 +38,7 @@
 </table>
 </div>
 </section>
+</div>
 </main>
 </body>
 </html>

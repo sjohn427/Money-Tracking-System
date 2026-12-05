@@ -95,9 +95,16 @@ function start() {
     rows.replaceChildren();
     for (const entry of tracker.entries) {
       const row = rows.insertRow();
-      for (const value of [entry.date, entry.description, entry.kind, entry.category ?? "—", dollars.format(entry.cents / 100)]) {
-        row.insertCell().textContent = value;
-      }
+      row.insertCell().textContent = entry.date;
+      row.insertCell().textContent = entry.description;
+      const badge = document.createElement("span");
+      badge.className = "badge " + entry.kind.toLowerCase();
+      badge.textContent = entry.kind;
+      row.insertCell().append(badge);
+      row.insertCell().textContent = entry.category ?? "—";
+      const amountCell = row.insertCell();
+      amountCell.className = entry.kind.toLowerCase();
+      amountCell.textContent = (entry instanceof Income ? "+" : "−") + dollars.format(entry.cents / 100);
       const button = document.createElement("button");
       button.type = "button";
       button.className = "delete";
